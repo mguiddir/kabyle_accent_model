@@ -1,0 +1,54 @@
+paths:
+  manifest: data/manifests/manifest.jsonl
+  audio_dir: data/audio
+  lyrics_dir: data/lyrics
+  segments_dir: data/segments
+  align_dir: data/align
+  models_dir: models
+  outputs_dir: outputs
+
+audio:
+  sample_rate: 16000
+  channels: 1
+  format: wav
+
+ffmpeg: C:\Users\Lenovo\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-9.1-full_build\bin
+youtube_player_client: android
+
+discover:
+  max_results_per_query: 40
+  queries:
+    - "Kabyle song paroles"
+    - "Kabyle lyrics"
+    - "Taqbaylit song"
+    - "chanson kabyle"
+    - "paroles kabyle"
+  artists:
+    - "Idir"
+    - "Lounis Ait Menguellet"
+    - "Takfarinas"
+    - "Djur Djou"
+    - "Ferhat Mehenni"
+    - "Kamel Hamiche"
+    - "Nadia Yacine"
+    - "Amirouche"
+  min_duration_sec: 120
+  max_duration_sec: 900
+
+lyrics:
+  prefer_description: true
+  sites:
+    - "https://www.lyrics.com"
+    - "https://paroles2chansons.com"
+
+g2p:
+  variant: kabyle-latin
+
+learn:
+  backend: rules            # rules (offline, no key) | ollama (local LLM) | gemini (cloud)
+  teacher_model: gemini-flash-latest
+  ollama_host: http://localhost:11434
+  ollama_model: llama3.1
+  whisper_model: small
+  temp_dir: data/learn/tmp
+  lexicon_out: data/learn/learned_lexicon.tsv

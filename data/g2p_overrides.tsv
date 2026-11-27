@@ -1,0 +1,4 @@
+# Kabyle G2P manual corrections: word<TAB>IPA  (lowercase word)
+# Examples (uncomment/edit). These override the rule-based G2P at runtime.
+# tanemmirt	tanəmːirt
+# kabyle	kabajl

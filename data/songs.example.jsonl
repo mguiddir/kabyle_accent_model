@@ -1,0 +1,5 @@
+# One song per line. Provide lyrics to skip ASR; otherwise lyrics come from
+# the video description, else Gemini transcribes the audio.
+{"url": "https://www.youtube.com/watch?v=8qcSdqc7QYo", "lyrics": "A vava inouva, ..."}
+https://www.youtube.com/watch?v=XXXXXXXXXXX
+{"url": "https://www.youtube.com/watch?v=YYYYYYYYYYY"}

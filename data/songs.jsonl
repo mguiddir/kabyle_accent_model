@@ -1,0 +1,55 @@
+# Songs to learn Kabyle pronunciation from.
+# Add one per line: a recording URL, or an object with authorized Kabyle lyrics
+# (for `make learn`) or timed Kabyle segments (for `make dataset`).
+# Use only recordings and transcripts you have permission to process.
+# Source channel: https://www.youtube.com/@awallyrics  (collected 2026-11-26)
+# TTS dataset example:
+# {"url":"https://example.org/permitted-recording","segments":[{"start":1.2,"end":2.5,"text":"Azul fell-iw"}]}
+# Lines starting with # are ignored.
+{"url": "https://www.youtube.com/watch?v=9JFZqVrlYEc", "title": "Yir Tayri (Win Tebwi lumja) | Lani Rabah | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=AtcaqDBPFPw", "title": "Lemhiba Ughilif | Azwaw Oussadi | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=CT1VwN7j1Ms", "title": "Ersed a Yides (Berceuse) | Idir | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=Xp25zTBYrC4", "title": "Aya Guitar | Karim Tizouiar | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=kKPZ8tya94Q", "title": "Thihdayine (Les filles) | Mehdi Mazeghrane | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=6En1HrJh4UI", "title": "Si Moh Umhand | Haddad Fateh | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=H9HB7JMHy7k", "title": "Tisura n tayri | Mehdi Mazeghrane | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=ox_TnHnyu4g", "title": "Tamacahut n tsekkurt | idir | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=UUrcOdQjkoE", "title": "Sligh i yemma (J'ai entendu ma mère) | Cherif kheddam | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=jjPryInLcts", "title": "Ad ughalen -  Ay abarwaq | Aït Menguellet | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=3X78aj8bxkM", "title": "Tagrawla (âmes paysannes/révolution) | Idir | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=IqIStdGrmZA", "title": "Zaraagh ur mgiregh ara (J’ai semé sans rien récolter) | ZOHRA  | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=bz5g59xbshY", "title": "Taghribt-iw (Sources) | Chorale TIDDUKLA | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=ybmNRSKJ2Cw", "title": "Ay asaru (Ah l'épilogue de ma vie)  | Malika Domrane | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=oGxorCCXEY8", "title": "Isefra (Poèmes) | Idir | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=UaEFtLbOh5Y", "title": "Ğǧet-iyi abrid | Ideflawen  | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=6a6B2A9OmP4", "title": "Ad ezzi ssaâ (La Roue du Destin) | Groupe Djurdjura | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=gmZ-pjspnGk", "title": "Tighri Bwgdud (Lefhama) | Idir | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=bm0cWRLP_bE", "title": "Telt yyam (Trois jours) | Ait Menguellet | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=rVk9Wrv3swQ", "title": "Tsuha (berceuse) || Sofiane duo Malika Domrane | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=voId2zdR_n8", "title": "Urgagh (J'ai rêvé que tu étais morte) | Si Moh | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=e4hILSzDHcY", "title": "Urgigh (J’ai attendu) | Ait Menguellet | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=injHU3nRbvg", "title": "Zwitt Rwitt | Idir | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=mqawHR-HsXo", "title": "Aqlalas | Version Originale - Assam Mouloud | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=oGFfng99N0U", "title": "Aya Lxir inu (À mon grand bonheur) | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=pVWZjDGaPGY", "title": "Mara Ad Yughal - Quand il reviendra l Djamel Allam | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=Cc4SVKqdmcA", "title": "Atsa - Là voilà l Djamel Allam | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=1uOp7QZGCn0", "title": "Adrar inu - Ma montagne | Idir | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=uMzqvy4ISM4", "title": "Tighri n Taggalt - La révolte de la veuve | Matoub Lounes | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=Rq3r4elktJk", "title": "Ayen Ayen - Pourquoi ?| Matoub Lounes | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=HsC6ddBZBwY", "title": "Muqlegh - J'ai contemplé | Idir | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=IOxOgaNHq9k", "title": "Ssendu  | Idir | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=7nPlL5ctb18", "title": "Cfigh - Je me souviens | Idir | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=lKdDW45Odyk", "title": "Ḥemlegh (J'aime) | Si Moh | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=0mZvFWBWUfE", "title": "Mliyi - Dis moi | Idir | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=WX-PV--5SQo", "title": "Id D Wass - Jour et Nuit | Les Abranis | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=dZGGQmNqtYY", "title": "Linda | Les Abranis | Avec Paroles et Traduction"}
+{"url": "https://www.youtube.com/watch?v=yXbYlDIE1IA", "title": "Tella | Djamel Allam | Avec Paroles et traduction"}
+{"url": "https://www.youtube.com/watch?v=dWyeB69SDaA", "title": "Zalgoum | Meksa Abdelkader | Avec Paroles et traduction"}
+{"url": "https://www.youtube.com/watch?v=dkrdHG7GLJ0", "title": "Yemma Tedda Haffi | Tagrawla | Avec Parole et traduction"}
+{"url": "https://www.youtube.com/watch?v=-F0r3fOZW1M", "title": "Anzar Anzar | Meksa Abdelkader | Avec Paroles et traduction"}
+{"url": "https://www.youtube.com/watch?v=7LAL8oP6qmI", "title": "A LEMRI - Ô Miroir | AMMAR KHODJA | Avec Paroles et traduction"}
+{"url": "https://www.youtube.com/watch?v=-oxm64aSeio", "title": "Cenud ḥemlɣakem - Chante, Je t'aime | Nourredine Chenoud | 1979 | avec Paroles et traduction"}
+{"url": "https://www.youtube.com/watch?v=-d10B2f5boo", "title": "MEL-IYI Kan - Montre-moi Seulement | Les Abranis | Avec Paroles et traduction"}
+{"url": "https://www.youtube.com/watch?v=9LOBIgXUAUA", "title": "Karima - A Yemma Tassa With Lyrics"}
+{"url": "https://www.youtube.com/watch?v=pRAlb0FhbMk", "title": "Lundja Lundja | Meksa Abdelkader | Avec paroles et traduction"}
+{"url": "https://www.youtube.com/watch?v=RWJUJUnnT9M", "title": "Cedhagh Tuksa Lexriff by Sofiane with Lyrics and Translation"}

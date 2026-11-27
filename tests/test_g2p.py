@@ -1,0 +1,26 @@
+from src.g2p.kabyle_g2p import text_to_ipa, word_to_ipa
+from src.g2p.ssml import to_ssml
+
+
+def test_single_letters():
+    assert word_to_ipa("kab") == "kab"
+    assert word_to_ipa("c") == "ʃ"
+    assert word_to_ipa("j") == "ʒ"
+    assert word_to_ipa("x") == "χ"
+
+
+def test_digraphs():
+    assert word_to_ipa("gh") == "ʁ"
+    assert word_to_ipa("kh") == "χ"
+    assert word_to_ipa("ou") == "u"
+    assert word_to_ipa("aa") == "aː"
+
+
+def test_exceptions_and_text():
+    assert word_to_ipa("tanemmirt") == "tanəmːirt"
+    assert "azul" in text_to_ipa("Azul fell-iw")
+
+
+def test_ssml_wraps_phoneme():
+    out = to_ssml("Azul")
+    assert "<speak" in out and "<phoneme" in out and 'alphabet="ipa"' in out
