@@ -2,7 +2,7 @@
   "_note": "Starting config for Coqui XTTS v2 fine-tuning on Kabyle. Adjust paths/epochs for your GPU box. See README 'Fine-tune' section.",
   "model": "xtts_v2",
   "language": "kab",
-  "dataset": "data/train/metadata.csv",
+  "dataset": "data/train/common_voice_kabyle/metadata_train.csv",
   "output_path": "models/xtts_kabyle",
   "epochs": 10,
   "batch_size": 2,

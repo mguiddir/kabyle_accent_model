@@ -1,4 +1,5 @@
 .venv/
+.venv-*/
 __pycache__/
 *.pyc
 *.pyo
@@ -28,3 +29,13 @@ data/manifests/lexicon.tsv
 data/learn/tmp/
 data/learn/learned_lexicon.tsv
 data/train/
+data/common_voice/
+data/downloads/common-voice-scripted-speech-27-0-kabyle-7c23583c.tar.gz
+data/downloads/common-voice-scripted-speech-27-0-kabyle-7c23583c.tar.gz.part
+
+# Copyrighted / non-redistributable content (do not push)
+*.pdf
+KILO_CHAT_LOG.txt
+data/downloads/
+data/learn/
+data/songs_one.jsonl

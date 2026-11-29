@@ -10,10 +10,21 @@ def test_single_letters():
 
 
 def test_digraphs():
-    assert word_to_ipa("gh") == "ʁ"
+    assert word_to_ipa("gh") == "ɣ"
     assert word_to_ipa("kh") == "χ"
     assert word_to_ipa("ou") == "u"
     assert word_to_ipa("aa") == "aː"
+
+
+def test_phonemes_from_kabyle_phonetics_reference():
+    assert word_to_ipa("ṣṛḍṭẓɛ") == "sˤrˤðˤtˤzˤʕ"
+    assert word_to_ipa("čǧğţȥ") == "t͡ʃd͡ʒd͡ʒt͡sd͡z"
+    assert word_to_ipa("t") == "t"
+    assert word_to_ipa("tt") == "tt"
+
+
+def test_nfc_normalizes_decomposed_graphemes():
+    assert text_to_ipa("s\u0323") == "sˤ"
 
 
 def test_exceptions_and_text():

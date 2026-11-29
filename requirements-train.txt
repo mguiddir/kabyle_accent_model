@@ -1,5 +1,5 @@
 torch>=2.2
 torchaudio>=2.2
-transformers>=4.40
+transformers>=4.40,<5
 datasets>=2.19
 TTS>=0.22
